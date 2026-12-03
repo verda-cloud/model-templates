@@ -1,0 +1,21 @@
+{
+  "engine": "sglang",
+  "model": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+  "name": "Nemotron 3.5 Super VL 120B · SGLang",
+  "display_name": "Nemotron 3.5 Super VL 120B · SGLang",
+  "explanation": "NVIDIA Nemotron 3.5 Super VL 120B (12B active) BF16 vision-language MoE model with Mamba-2/Transformer hybrid backbone and C-RADIO vision encoder. Configured with 8-way tensor parallelism, Nemotron 3 reasoning parser, and Qwen3 Coder tool parser.",
+  "short_explanation": "Nemotron 3.5 Super VL 120B BF16 vision-language model",
+  "trust_remote_code": true,
+  "gpu_types": ["h100", "h200", "b200"],
+  "model_mode": "vision",
+  "image_tag": "v0.5.23",
+  "model_loader_extra_config": {
+    "enable_multithread_load": true,
+    "num_threads": 32
+  },
+  "sglang": {
+    "tp": 8,
+    "reasoning_parser": "nemotron_3",
+    "tool_call_parser": "qwen3_coder"
+  }
+}

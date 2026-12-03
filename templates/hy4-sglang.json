@@ -1,0 +1,19 @@
+{
+  "engine": "sglang",
+  "model": "tencent/Hy4",
+  "name": "Tencent Hy4 · SGLang",
+  "display_name": "Tencent Hy4 · SGLang",
+  "explanation": "Tencent Hy4 770B (49B active) Mixture-of-Experts flagship model with 1M context window and cross-modal reasoning capabilities. Configured with 8-way tensor parallelism and multithread loading.",
+  "short_explanation": "Tencent Hy4 770B MoE with 8-way TP",
+  "trust_remote_code": true,
+  "gpu_types": ["h200", "b200"],
+  "model_mode": "hybrid",
+  "image_tag": "v0.5.23",
+  "model_loader_extra_config": {
+    "enable_multithread_load": true,
+    "num_threads": 64
+  },
+  "sglang": {
+    "tp": 8
+  }
+}
