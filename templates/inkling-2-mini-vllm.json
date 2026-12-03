@@ -1,0 +1,20 @@
+{
+  "engine": "vllm",
+  "model": "thinkingmachines/Inkling-2-Mini",
+  "name": "Inkling 2 Mini · vLLM",
+  "display_name": "Inkling 2 Mini · vLLM",
+  "explanation": "Thinking Machines Lab Inkling-2-Mini 26B (3.4B active) looped transformer Mixture-of-Experts model with 1M context window. Uses the dedicated vLLM Inkling-2-Mini image with the Inkling reasoning parser for single-GPU deployment.",
+  "short_explanation": "Inkling 2 Mini 26B looped MoE single GPU",
+  "trust_remote_code": true,
+  "gpu_types": ["h100", "h200", "b200", "RTX PRO 6000"],
+  "model_mode": "thinking",
+  "image_tag": "inkling-2-mini",
+  "vllm": {
+    "tensor_parallel_size": 1,
+    "dtype": "auto",
+    "gpu_memory_utilization": 0.9,
+    "enable_prefix_caching": true,
+    "enable_chunked_prefill": true,
+    "reasoning_parser": "inkling"
+  }
+}

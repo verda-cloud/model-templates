@@ -1,0 +1,17 @@
+{
+  "engine": "sglang",
+  "model": "LiquidAI/LFM3-1.7B",
+  "name": "LFM3 1.7B · SGLang",
+  "display_name": "LFM3 1.7B · SGLang",
+  "explanation": "Liquid AI LFM3 1.7B tri-hybrid small language model combining gated short convolutions, sliding-window attention, and global attention. Optimized for single-GPU deployment with 256K context and reasoning support.",
+  "short_explanation": "LFM3 1.7B single GPU tri-hybrid model",
+  "trust_remote_code": true,
+  "gpu_types": ["h100", "h200", "b200", "RTX PRO 6000"],
+  "model_mode": "hybrid",
+  "image_tag": "v0.5.23",
+  "sglang": {
+    "tp": 1,
+    "reasoning_parser": "qwen3",
+    "disable_cuda_graph": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "engine": "sglang",
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "name": "DeepSeek V4.1 Flash · SGLang",
+  "display_name": "DeepSeek V4.1 Flash · SGLang",
+  "explanation": "DeepSeek V4.1 Flash (1017) 552B sparse Mixture-of-Experts model with 1M context window, dynamic reasoning effort, and agentic tool calling. Configured with 8-way tensor parallelism and DeepSeek V4.1 reasoning and tool call parsers.",
+  "short_explanation": "DeepSeek V4.1 Flash MoE with reasoning and tools",
+  "gpu_types": ["h200", "b200"],
+  "model_mode": "hybrid",
+  "image_tag": "v0.5.23",
+  "model_loader_extra_config": {
+    "enable_multithread_load": true,
+    "num_threads": 64
+  },
+  "sglang": {
+    "tp": 8,
+    "reasoning_parser": "deepseek_v41",
+    "tool_call_parser": "deepseek_v41"
+  }
+}
