@@ -1,0 +1,20 @@
+{
+  "engine": "vllm",
+  "model": "IFM/K2-Horizon-3.7B",
+  "name": "K2 Horizon 3.7B · vLLM",
+  "display_name": "K2 Horizon 3.7B · vLLM",
+  "explanation": "IFM K2-Horizon 3.7B dense reasoning model optimized for long-context scientific, mathematical, and coding workflows. Configured for single-GPU deployment with prefix caching, chunked prefill, and DeepSeek-R1 reasoning parser.",
+  "short_explanation": "K2 Horizon 3.7B single GPU reasoning model",
+  "gpu_types": ["h100", "h200", "b200", "RTX PRO 6000"],
+  "model_mode": "thinking",
+  "image_tag": "v0.34.0",
+  "vllm": {
+    "tensor_parallel_size": 1,
+    "dtype": "bfloat16",
+    "max_model_len": 131072,
+    "gpu_memory_utilization": 0.9,
+    "enable_prefix_caching": true,
+    "enable_chunked_prefill": true,
+    "reasoning_parser": "deepseek_r1"
+  }
+}

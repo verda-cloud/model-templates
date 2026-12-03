@@ -1,0 +1,24 @@
+{
+  "engine": "vllm",
+  "model": "moonshotai/Kimi-K3.1-Pro",
+  "name": "Kimi K3.1 Pro · vLLM",
+  "display_name": "Kimi K3.1 Pro · vLLM",
+  "explanation": "Moonshot AI Kimi-K3.1-Pro frontier agentic Mixture-of-Experts model with Kimi Delta Attention and 1M context support. Configured with 8-way tensor parallelism, prefix caching, chunked prefill, and Kimi K3 reasoning parser.",
+  "short_explanation": "Kimi K3.1 Pro frontier MoE with 8-way TP",
+  "trust_remote_code": true,
+  "gpu_types": ["h200", "b200"],
+  "model_mode": "thinking",
+  "image_tag": "v0.34.0",
+  "model_loader_extra_config": {
+    "enable_multithread_load": true,
+    "num_threads": 64
+  },
+  "vllm": {
+    "tensor_parallel_size": 8,
+    "dtype": "auto",
+    "gpu_memory_utilization": 0.9,
+    "enable_prefix_caching": true,
+    "enable_chunked_prefill": true,
+    "reasoning_parser": "kimi_k3"
+  }
+}
