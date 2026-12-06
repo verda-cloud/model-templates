@@ -2,7 +2,6 @@
   "engine": "sglang",
   "model": "Qwen/Qwen3.8-27B",
   "name": "Qwen3.8 27B · SGLang",
-  "display_name": "Qwen3.8 27B · SGLang",
   "explanation": "Qwen3.8 27B dense hybrid reasoning model with strong general knowledge, coding, and agentic capabilities. Configured with 2-way tensor parallelism, Qwen3 reasoning parser, and Qwen3 Coder tool parser.",
   "short_explanation": "Qwen3.8 27B hybrid with reasoning and tools",
   "gpu_types": ["h100", "h200", "b200"],

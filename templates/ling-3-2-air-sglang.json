@@ -2,7 +2,6 @@
   "engine": "sglang",
   "model": "inclusionAI/Ling-3.2-air",
   "name": "Ling 3.2 Air · SGLang",
-  "display_name": "Ling 3.2 Air · SGLang",
   "explanation": "InclusionAI Ling-3.2-air 128B Mixture-of-Experts model with hybrid MLA/KDA architecture. Configured for 8-way tensor parallelism with Ling3 reasoning and tool calling parsers.",
   "short_explanation": "Ling 3.2 Air 128B MoE with reasoning and tools",
   "trust_remote_code": true,

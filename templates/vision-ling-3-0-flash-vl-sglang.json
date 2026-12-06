@@ -2,12 +2,11 @@
   "engine": "sglang",
   "model": "inclusionAI/Ling-3.0-flash-VL",
   "name": "Ling 3.0 Flash VL · SGLang",
-  "display_name": "Ling 3.0 Flash VL · SGLang",
   "explanation": "InclusionAI Ling-3.0-flash-VL 124B (5.5B active) native multimodal vision-language MoE model. Configured for 4-way tensor parallelism with Ling3 reasoning and tool calling parsers.",
   "short_explanation": "Ling 3.0 Flash VL 124B MoE vision-language model",
   "trust_remote_code": true,
   "gpu_types": ["h200", "b200"],
-  "model_mode": "vision",
+  "model_mode": "hybrid",
   "image_tag": "v0.5.23",
   "model_loader_extra_config": {
     "enable_multithread_load": true,

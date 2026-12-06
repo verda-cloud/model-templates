@@ -2,10 +2,9 @@
   "engine": "vllm",
   "model": "ibm-granite/granite-4.2-3b",
   "name": "Granite 4.2 3B · vLLM",
-  "display_name": "Granite 4.2 3B · vLLM",
   "explanation": "IBM Granite 4.2 3B dense enterprise model with native chain-of-thought reasoning and multilingual support. Configured for single-GPU deployment in BF16 with prefix caching, chunked prefill, and reasoning parser.",
   "short_explanation": "IBM Granite 4.2 3B single GPU reasoning model",
-  "gpu_types": ["h100", "h200", "b200", "RTX PRO 6000"],
+  "gpu_types": ["h100", "h200", "b200", "rtx6000-pro"],
   "model_mode": "thinking",
   "image_tag": "v0.34.0",
   "vllm": {

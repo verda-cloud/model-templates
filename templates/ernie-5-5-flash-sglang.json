@@ -2,7 +2,6 @@
   "engine": "sglang",
   "model": "baidu/ERNIE-5.5-Flash-Preview",
   "name": "ERNIE 5.5 Flash Preview · SGLang",
-  "display_name": "ERNIE 5.5 Flash Preview · SGLang",
   "explanation": "Baidu ERNIE 5.5 Flash Preview 280B (14B active) sparse Mixture-of-Experts model optimized for programming and multi-step agent workflows. Configured with 8-way tensor parallelism, 128K context length, and ERNIE 5.5 reasoning and tool call parsers.",
   "short_explanation": "ERNIE 5.5 Flash 280B MoE with reasoning and tools",
   "trust_remote_code": true,
