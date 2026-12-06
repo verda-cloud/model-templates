@@ -105,6 +105,7 @@ type VLLMConfig struct {
 	ServedModelName      *string `json:"served_model_name,omitempty"`
 
 	DataParallelSize           *int    `json:"data_parallel_size,omitempty"`
+	EnableExpertParallel       *bool   `json:"enable_expert_parallel,omitempty"`
 	DistributedExecutorBackend *string `json:"distributed_executor_backend,omitempty"`
 
 	SwapSpace           *int `json:"swap_space,omitempty"`

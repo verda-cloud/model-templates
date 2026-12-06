@@ -351,6 +351,11 @@ Number of data parallel replicas.
 - **Use when:** Need to scale throughput with multiple model replicas
 - **Example:** `"data_parallel_size": 2`
 
+##### `enable_expert_parallel` (boolean, optional)
+Enable expert parallelism to distribute Mixture-of-Experts (MoE) experts across GPUs.
+- **Use when:** Running MoE models across multiple GPUs
+- **Example:** `"enable_expert_parallel": true`
+
 ##### `distributed_executor_backend` (string, optional)
 Backend for distributed execution.
 - **Valid values:** `"ray"`, `"mp"` (multiprocessing), `"uni"`, `"external_launcher"`

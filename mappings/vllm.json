@@ -26,6 +26,13 @@
       "required": false,
       "description": "Number of data parallel replicas"
     },
+    "vllm.enable_expert_parallel": {
+      "json_path": "vllm.enable_expert_parallel",
+      "cli_flag": "--enable-expert-parallel",
+      "type": "bool_flag",
+      "required": false,
+      "description": "Enable expert parallelism for Mixture-of-Experts (MoE) models"
+    },
     "vllm.dtype": {
       "json_path": "vllm.dtype",
       "cli_flag": "--dtype",
