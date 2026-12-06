@@ -6,7 +6,7 @@
   "explanation": "Baidu ERNIE 5.5 Flash Preview 280B (14B active) sparse Mixture-of-Experts model optimized for programming and multi-step agent workflows. Configured with 8-way tensor parallelism, 128K context length, and ERNIE 5.5 reasoning and tool call parsers.",
   "short_explanation": "ERNIE 5.5 Flash 280B MoE with reasoning and tools",
   "trust_remote_code": true,
-  "gpu_types": ["h200", "b200"],
+  "gpu_types": ["h200", "b200", "b300"],
   "model_mode": "hybrid",
   "image_tag": "v0.5.23",
   "model_loader_extra_config": {

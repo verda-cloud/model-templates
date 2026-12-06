@@ -3,10 +3,10 @@
   "model": "Amazon-FMR/Ergo",
   "name": "Amazon Ergo · vLLM",
   "display_name": "Amazon Ergo · vLLM",
-  "explanation": "Amazon Frontier Model Research Ergo 1.1T (55B active) Mixture-of-Experts model built for software engineering and agentic workflows with 1M context support. Configured for 8-way tensor and expert parallelism with prefix caching and chunked prefill.",
+  "explanation": "Amazon Frontier Model Research Ergo 1.1T (55B active) Mixture-of-Experts model (native MXFP4 weights, ~626 GB) built for software engineering and agentic workflows with 1M context support. Configured for 8-way tensor and expert parallelism with prefix caching and chunked prefill.",
   "short_explanation": "Amazon Ergo 1.1T MoE for coding and agents",
   "trust_remote_code": true,
-  "gpu_types": ["h200", "b200"],
+  "gpu_types": ["h200", "b200", "b300"],
   "model_mode": "thinking",
   "image_tag": "v0.34.0",
   "model_loader_extra_config": {
