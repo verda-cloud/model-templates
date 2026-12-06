@@ -6,7 +6,7 @@
   "explanation": "Moonshot AI Kimi-K3.1-Pro frontier agentic Mixture-of-Experts model with Kimi Delta Attention and 1M context support. Configured with 8-way tensor parallelism, prefix caching, chunked prefill, and Kimi K3 reasoning parser.",
   "short_explanation": "Kimi K3.1 Pro frontier MoE with 8-way TP",
   "trust_remote_code": true,
-  "gpu_types": ["h200", "b200"],
+  "gpu_types": ["b300"],
   "model_mode": "thinking",
   "image_tag": "v0.34.0",
   "model_loader_extra_config": {
