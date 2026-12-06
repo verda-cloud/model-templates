@@ -2,7 +2,6 @@
   "engine": "sglang",
   "model": "Nanbeige/Nanbeige4.3-33B",
   "name": "Nanbeige 4.3 33B · SGLang",
-  "display_name": "Nanbeige 4.3 33B · SGLang",
   "explanation": "Nanbeige 4.3 33B dense model built for agentic coding, STEM reasoning, and long-context workflows. Configured with 2-way tensor parallelism and Qwen3-compatible reasoning and tool call parsers.",
   "short_explanation": "Nanbeige 4.3 33B dense model with reasoning and tools",
   "gpu_types": ["h100", "h200", "b200"],

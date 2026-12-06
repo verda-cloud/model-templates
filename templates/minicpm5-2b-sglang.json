@@ -2,10 +2,9 @@
   "engine": "sglang",
   "model": "openbmb/MiniCPM5-2B",
   "name": "MiniCPM5 2B · SGLang",
-  "display_name": "MiniCPM5 2B · SGLang",
   "explanation": "OpenBMB MiniCPM5 2B compact dense hybrid reasoning model supporting 128K context, dynamic think/no-think control, and tool calling. Configured for single-GPU deployment with MiniCPM5 tool call parser.",
   "short_explanation": "MiniCPM5 2B single GPU hybrid model",
-  "gpu_types": ["h100", "h200", "b200", "RTX PRO 6000"],
+  "gpu_types": ["h100", "h200", "b200", "rtx6000-pro"],
   "model_mode": "hybrid",
   "image_tag": "v0.5.23",
   "sglang": {

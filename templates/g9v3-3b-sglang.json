@@ -2,10 +2,9 @@
   "engine": "sglang",
   "model": "ai9stars/G9v3-3B",
   "name": "G9v3 3B · SGLang",
-  "display_name": "G9v3 3B · SGLang",
   "explanation": "AI9Stars G9v3 3B lightweight Llama-based bilingual model supporting 128K context, tool calling, and toggleable thinking mode. Configured for single-GPU deployment with automatic reasoning parsing.",
   "short_explanation": "G9v3 3B single GPU bilingual hybrid model",
-  "gpu_types": ["h100", "h200", "b200", "RTX PRO 6000"],
+  "gpu_types": ["h100", "h200", "b200", "rtx6000-pro"],
   "model_mode": "hybrid",
   "image_tag": "v0.5.23",
   "sglang": {
